@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-28",
+  "last_updated": "2026-11-29",
   "source": "Goodreturns",
   "unit": "INR per litre",
   "prices": {
@@ -49,14 +49,14 @@
       {
         "city": "Gurgaon",
         "price": 102.77,
-        "yesterday": 102.97,
-        "change": -0.2
+        "yesterday": 102.77,
+        "change": 0.0
       },
       {
         "city": "Noida",
         "price": 101.96,
-        "yesterday": 102.12,
-        "change": -0.16
+        "yesterday": 101.96,
+        "change": 0.0
       },
       {
         "city": "Bangalore",
@@ -135,14 +135,14 @@
       {
         "city": "Gurgaon",
         "price": 95.44,
-        "yesterday": 95.64,
-        "change": -0.2
+        "yesterday": 95.44,
+        "change": 0.0
       },
       {
         "city": "Noida",
         "price": 95.44,
-        "yesterday": 95.56,
-        "change": -0.12
+        "yesterday": 95.44,
+        "change": 0.0
       },
       {
         "city": "Bangalore",
@@ -188,9 +188,9 @@
       },
       {
         "city": "Thiruvananthapuram",
-        "price": 104.41,
-        "yesterday": 104.4,
-        "change": 0.01
+        "price": 104.4,
+        "yesterday": 104.41,
+        "change": -0.01
       }
     ]
   },
@@ -210,8 +210,8 @@
       },
       {
         "state": "Arunachal Pradesh",
-        "price": 97.7,
-        "yesterday": 97.7,
+        "price": 97.96,
+        "yesterday": 97.96,
         "change": 0.0
       },
       {
@@ -234,14 +234,14 @@
       },
       {
         "state": "Chhatisgarh",
-        "price": 109.73,
-        "yesterday": 109.73,
+        "price": 108.06,
+        "yesterday": 108.06,
         "change": 0.0
       },
       {
         "state": "Dadra and Nagar Haveli and Daman and Diu",
-        "price": 99.5,
-        "yesterday": 99.5,
+        "price": 99.44,
+        "yesterday": 99.44,
         "change": 0.0
       },
       {
@@ -270,8 +270,8 @@
       },
       {
         "state": "Himachal Pradesh",
-        "price": 103.14,
-        "yesterday": 103.14,
+        "price": 103.15,
+        "yesterday": 103.15,
         "change": 0.0
       },
       {
@@ -312,8 +312,8 @@
       },
       {
         "state": "Madhya Pradesh",
-        "price": 114.57,
-        "yesterday": 114.57,
+        "price": 114.36,
+        "yesterday": 114.36,
         "change": 0.0
       },
       {
@@ -324,8 +324,8 @@
       },
       {
         "state": "Manipur",
-        "price": 106.9,
-        "yesterday": 106.9,
+        "price": 107.32,
+        "yesterday": 107.32,
         "change": 0.0
       },
       {
@@ -428,8 +428,8 @@
       },
       {
         "state": "Arunachal Pradesh",
-        "price": 87.11,
-        "yesterday": 87.11,
+        "price": 87.32,
+        "yesterday": 87.32,
         "change": 0.0
       },
       {
@@ -452,14 +452,14 @@
       },
       {
         "state": "Chhatisgarh",
-        "price": 103.0,
-        "yesterday": 103.0,
+        "price": 101.32,
+        "yesterday": 101.32,
         "change": 0.0
       },
       {
         "state": "Dadra and Nagar Haveli and Daman and Diu",
-        "price": 95.4,
-        "yesterday": 95.4,
+        "price": 95.33,
+        "yesterday": 95.33,
         "change": 0.0
       },
       {
@@ -488,8 +488,8 @@
       },
       {
         "state": "Himachal Pradesh",
-        "price": 95.27,
-        "yesterday": 95.27,
+        "price": 95.28,
+        "yesterday": 95.28,
         "change": 0.0
       },
       {
@@ -512,8 +512,8 @@
       },
       {
         "state": "Kerala",
-        "price": 104.41,
-        "yesterday": 104.41,
+        "price": 104.4,
+        "yesterday": 104.4,
         "change": 0.0
       },
       {
@@ -530,8 +530,8 @@
       },
       {
         "state": "Madhya Pradesh",
-        "price": 99.64,
-        "yesterday": 99.64,
+        "price": 99.48,
+        "yesterday": 99.48,
         "change": 0.0
       },
       {
@@ -542,8 +542,8 @@
       },
       {
         "state": "Manipur",
-        "price": 92.59,
-        "yesterday": 92.59,
+        "price": 92.97,
+        "yesterday": 92.97,
         "change": 0.0
       },
       {
@@ -2087,6 +2087,17 @@
     },
     {
       "date": "2026-11-28",
+      "petrol_delhi": 102.12,
+      "diesel_delhi": 95.2,
+      "petrol_mumbai": 111.21,
+      "diesel_mumbai": 97.83,
+      "petrol_chennai": 107.76,
+      "diesel_chennai": 99.55,
+      "petrol_bangalore": 111.68,
+      "diesel_bangalore": 99.56
+    },
+    {
+      "date": "2026-11-29",
       "petrol_delhi": 102.12,
       "diesel_delhi": 95.2,
       "petrol_mumbai": 111.21,
