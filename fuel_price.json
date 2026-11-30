@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29",
+  "last_updated": "2026-11-30",
   "source": "Goodreturns",
   "unit": "INR per litre",
   "prices": {
@@ -48,9 +48,9 @@
       },
       {
         "city": "Gurgaon",
-        "price": 102.77,
+        "price": 102.97,
         "yesterday": 102.77,
-        "change": 0.0
+        "change": 0.2
       },
       {
         "city": "Noida",
@@ -134,9 +134,9 @@
       },
       {
         "city": "Gurgaon",
-        "price": 95.44,
+        "price": 95.64,
         "yesterday": 95.44,
-        "change": 0.0
+        "change": 0.2
       },
       {
         "city": "Noida",
@@ -189,8 +189,8 @@
       {
         "city": "Thiruvananthapuram",
         "price": 104.4,
-        "yesterday": 104.41,
-        "change": -0.01
+        "yesterday": 104.4,
+        "change": 0.0
       }
     ]
   },
@@ -200,12 +200,6 @@
         "state": "Andaman & Nicobar",
         "price": 88.66,
         "yesterday": 88.66,
-        "change": 0.0
-      },
-      {
-        "state": "Andhra Pradesh",
-        "price": 117.51,
-        "yesterday": 117.51,
         "change": 0.0
       },
       {
@@ -324,9 +318,9 @@
       },
       {
         "state": "Manipur",
-        "price": 107.32,
+        "price": 106.9,
         "yesterday": 107.32,
-        "change": 0.0
+        "change": -0.42
       },
       {
         "state": "Meghalaya",
@@ -418,12 +412,6 @@
         "state": "Andaman & Nicobar",
         "price": 84.56,
         "yesterday": 84.56,
-        "change": 0.0
-      },
-      {
-        "state": "Andhra Pradesh",
-        "price": 105.2,
-        "yesterday": 105.2,
         "change": 0.0
       },
       {
@@ -542,9 +530,9 @@
       },
       {
         "state": "Manipur",
-        "price": 92.97,
+        "price": 92.59,
         "yesterday": 92.97,
-        "change": 0.0
+        "change": -0.38
       },
       {
         "state": "Meghalaya",
@@ -2098,6 +2086,17 @@
     },
     {
       "date": "2026-11-29",
+      "petrol_delhi": 102.12,
+      "diesel_delhi": 95.2,
+      "petrol_mumbai": 111.21,
+      "diesel_mumbai": 97.83,
+      "petrol_chennai": 107.76,
+      "diesel_chennai": 99.55,
+      "petrol_bangalore": 111.68,
+      "diesel_bangalore": 99.56
+    },
+    {
+      "date": "2026-11-30",
       "petrol_delhi": 102.12,
       "diesel_delhi": 95.2,
       "petrol_mumbai": 111.21,
