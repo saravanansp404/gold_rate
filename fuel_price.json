@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02",
+  "last_updated": "2026-12-03",
   "source": "Goodreturns",
   "unit": "INR per litre",
   "prices": {
@@ -8,7 +8,7 @@
       "mumbai": 111.21,
       "chennai": 107.76,
       "kolkata": 113.51,
-      "bangalore": 110.82,
+      "bangalore": 111.68,
       "hyderabad": 116.15
     },
     "diesel": {
@@ -16,7 +16,7 @@
       "mumbai": 97.83,
       "chennai": 99.55,
       "kolkata": 99.82,
-      "bangalore": 98.77,
+      "bangalore": 99.56,
       "hyderabad": 104.23
     }
   },
@@ -60,9 +60,9 @@
       },
       {
         "city": "Bangalore",
-        "price": 110.82,
-        "yesterday": 111.68,
-        "change": -0.86
+        "price": 111.68,
+        "yesterday": 110.82,
+        "change": 0.86
       },
       {
         "city": "Bhubaneswar",
@@ -146,9 +146,9 @@
       },
       {
         "city": "Bangalore",
-        "price": 98.77,
-        "yesterday": 99.56,
-        "change": -0.79
+        "price": 99.56,
+        "yesterday": 98.77,
+        "change": 0.79
       },
       {
         "city": "Bhubaneswar",
@@ -203,213 +203,9 @@
         "change": 0.0
       },
       {
-        "state": "Andhra Pradesh",
-        "price": 117.51,
-        "yesterday": 117.51,
-        "change": 0.0
-      },
-      {
         "state": "Arunachal Pradesh",
         "price": 97.96,
         "yesterday": 97.96,
-        "change": 0.0
-      },
-      {
-        "state": "Assam",
-        "price": 105.73,
-        "yesterday": 105.73,
-        "change": 0.0
-      },
-      {
-        "state": "Bihar",
-        "price": 113.37,
-        "yesterday": 113.37,
-        "change": 0.0
-      },
-      {
-        "state": "Chandigarh",
-        "price": 101.54,
-        "yesterday": 101.54,
-        "change": 0.0
-      },
-      {
-        "state": "Chhatisgarh",
-        "price": 108.06,
-        "yesterday": 108.06,
-        "change": 0.0
-      },
-      {
-        "state": "Dadra and Nagar Haveli and Daman and Diu",
-        "price": 99.44,
-        "yesterday": 99.44,
-        "change": 0.0
-      },
-      {
-        "state": "Delhi",
-        "price": 102.12,
-        "yesterday": 102.12,
-        "change": 0.0
-      },
-      {
-        "state": "Goa",
-        "price": 104.0,
-        "yesterday": 104.0,
-        "change": 0.0
-      },
-      {
-        "state": "Gujarat",
-        "price": 102.04,
-        "yesterday": 102.04,
-        "change": 0.0
-      },
-      {
-        "state": "Haryana",
-        "price": 103.35,
-        "yesterday": 103.35,
-        "change": 0.0
-      },
-      {
-        "state": "Himachal Pradesh",
-        "price": 103.15,
-        "yesterday": 103.15,
-        "change": 0.0
-      },
-      {
-        "state": "Jammu & Kashmir",
-        "price": 104.13,
-        "yesterday": 104.13,
-        "change": 0.0
-      },
-      {
-        "state": "Jharkhand",
-        "price": 106.19,
-        "yesterday": 106.19,
-        "change": 0.0
-      },
-      {
-        "state": "Karnataka",
-        "price": 110.82,
-        "yesterday": 110.82,
-        "change": 0.0
-      },
-      {
-        "state": "Kerala",
-        "price": 115.49,
-        "yesterday": 115.49,
-        "change": 0.0
-      },
-      {
-        "state": "Ladakh",
-        "price": 110.01,
-        "yesterday": 110.01,
-        "change": 0.0
-      },
-      {
-        "state": "Lakshadweep",
-        "price": 107.5,
-        "yesterday": 107.5,
-        "change": 0.0
-      },
-      {
-        "state": "Madhya Pradesh",
-        "price": 114.36,
-        "yesterday": 114.36,
-        "change": 0.0
-      },
-      {
-        "state": "Maharashtra",
-        "price": 111.21,
-        "yesterday": 111.21,
-        "change": 0.0
-      },
-      {
-        "state": "Manipur",
-        "price": 106.9,
-        "yesterday": 106.9,
-        "change": 0.0
-      },
-      {
-        "state": "Meghalaya",
-        "price": 102.64,
-        "yesterday": 102.64,
-        "change": 0.0
-      },
-      {
-        "state": "Mizoram",
-        "price": 106.54,
-        "yesterday": 106.54,
-        "change": 0.0
-      },
-      {
-        "state": "Nagaland",
-        "price": 104.9,
-        "yesterday": 104.9,
-        "change": 0.0
-      },
-      {
-        "state": "Odisha",
-        "price": 108.97,
-        "yesterday": 108.97,
-        "change": 0.0
-      },
-      {
-        "state": "Pondicherry",
-        "price": 103.58,
-        "yesterday": 103.58,
-        "change": 0.0
-      },
-      {
-        "state": "Punjab",
-        "price": 105.56,
-        "yesterday": 105.56,
-        "change": 0.0
-      },
-      {
-        "state": "Rajasthan",
-        "price": 113.19,
-        "yesterday": 113.19,
-        "change": 0.0
-      },
-      {
-        "state": "Sikkim",
-        "price": 110.8,
-        "yesterday": 110.8,
-        "change": 0.0
-      },
-      {
-        "state": "Tamil Nadu",
-        "price": 107.76,
-        "yesterday": 107.76,
-        "change": 0.0
-      },
-      {
-        "state": "Telangana",
-        "price": 116.15,
-        "yesterday": 116.15,
-        "change": 0.0
-      },
-      {
-        "state": "Tripura",
-        "price": 104.96,
-        "yesterday": 104.96,
-        "change": 0.0
-      },
-      {
-        "state": "Uttar Pradesh",
-        "price": 102.23,
-        "yesterday": 102.23,
-        "change": 0.0
-      },
-      {
-        "state": "Uttarakhand",
-        "price": 99.54,
-        "yesterday": 99.54,
-        "change": 0.0
-      },
-      {
-        "state": "West Bengal",
-        "price": 113.51,
-        "yesterday": 113.51,
         "change": 0.0
       }
     ],
@@ -421,213 +217,9 @@
         "change": 0.0
       },
       {
-        "state": "Andhra Pradesh",
-        "price": 105.2,
-        "yesterday": 105.2,
-        "change": 0.0
-      },
-      {
         "state": "Arunachal Pradesh",
         "price": 87.32,
         "yesterday": 87.32,
-        "change": 0.0
-      },
-      {
-        "state": "Assam",
-        "price": 97.23,
-        "yesterday": 97.23,
-        "change": 0.0
-      },
-      {
-        "state": "Bihar",
-        "price": 99.36,
-        "yesterday": 99.36,
-        "change": 0.0
-      },
-      {
-        "state": "Chandigarh",
-        "price": 89.47,
-        "yesterday": 89.47,
-        "change": 0.0
-      },
-      {
-        "state": "Chhatisgarh",
-        "price": 101.32,
-        "yesterday": 101.32,
-        "change": 0.0
-      },
-      {
-        "state": "Dadra and Nagar Haveli and Daman and Diu",
-        "price": 95.33,
-        "yesterday": 95.33,
-        "change": 0.0
-      },
-      {
-        "state": "Delhi",
-        "price": 95.2,
-        "yesterday": 95.2,
-        "change": 0.0
-      },
-      {
-        "state": "Goa",
-        "price": 95.88,
-        "yesterday": 95.88,
-        "change": 0.0
-      },
-      {
-        "state": "Gujarat",
-        "price": 98.15,
-        "yesterday": 98.15,
-        "change": 0.0
-      },
-      {
-        "state": "Haryana",
-        "price": 96.01,
-        "yesterday": 96.01,
-        "change": 0.0
-      },
-      {
-        "state": "Himachal Pradesh",
-        "price": 95.28,
-        "yesterday": 95.28,
-        "change": 0.0
-      },
-      {
-        "state": "Jammu & Kashmir",
-        "price": 92.81,
-        "yesterday": 92.81,
-        "change": 0.0
-      },
-      {
-        "state": "Jharkhand",
-        "price": 101.31,
-        "yesterday": 101.31,
-        "change": 0.0
-      },
-      {
-        "state": "Karnataka",
-        "price": 98.77,
-        "yesterday": 98.77,
-        "change": 0.0
-      },
-      {
-        "state": "Kerala",
-        "price": 104.4,
-        "yesterday": 104.4,
-        "change": 0.0
-      },
-      {
-        "state": "Ladakh",
-        "price": 94.73,
-        "yesterday": 94.73,
-        "change": 0.0
-      },
-      {
-        "state": "Lakshadweep",
-        "price": 102.8,
-        "yesterday": 102.8,
-        "change": 0.0
-      },
-      {
-        "state": "Madhya Pradesh",
-        "price": 99.48,
-        "yesterday": 99.48,
-        "change": 0.0
-      },
-      {
-        "state": "Maharashtra",
-        "price": 97.83,
-        "yesterday": 97.83,
-        "change": 0.0
-      },
-      {
-        "state": "Manipur",
-        "price": 92.59,
-        "yesterday": 92.59,
-        "change": 0.0
-      },
-      {
-        "state": "Meghalaya",
-        "price": 94.13,
-        "yesterday": 94.13,
-        "change": 0.0
-      },
-      {
-        "state": "Mizoram",
-        "price": 95.16,
-        "yesterday": 95.16,
-        "change": 0.0
-      },
-      {
-        "state": "Nagaland",
-        "price": 96.18,
-        "yesterday": 96.18,
-        "change": 0.0
-      },
-      {
-        "state": "Odisha",
-        "price": 100.68,
-        "yesterday": 100.68,
-        "change": 0.0
-      },
-      {
-        "state": "Pondicherry",
-        "price": 93.79,
-        "yesterday": 93.79,
-        "change": 0.0
-      },
-      {
-        "state": "Punjab",
-        "price": 95.47,
-        "yesterday": 95.47,
-        "change": 0.0
-      },
-      {
-        "state": "Rajasthan",
-        "price": 98.25,
-        "yesterday": 98.25,
-        "change": 0.0
-      },
-      {
-        "state": "Sikkim",
-        "price": 97.7,
-        "yesterday": 97.7,
-        "change": 0.0
-      },
-      {
-        "state": "Tamil Nadu",
-        "price": 99.55,
-        "yesterday": 99.55,
-        "change": 0.0
-      },
-      {
-        "state": "Telangana",
-        "price": 104.23,
-        "yesterday": 104.23,
-        "change": 0.0
-      },
-      {
-        "state": "Tripura",
-        "price": 93.85,
-        "yesterday": 93.85,
-        "change": 0.0
-      },
-      {
-        "state": "Uttar Pradesh",
-        "price": 95.71,
-        "yesterday": 95.71,
-        "change": 0.0
-      },
-      {
-        "state": "Uttarakhand",
-        "price": 95.05,
-        "yesterday": 95.05,
-        "change": 0.0
-      },
-      {
-        "state": "West Bengal",
-        "price": 99.82,
-        "yesterday": 99.82,
         "change": 0.0
       }
     ]
@@ -2128,6 +1720,17 @@
       "diesel_chennai": 99.55,
       "petrol_bangalore": 110.82,
       "diesel_bangalore": 98.77
+    },
+    {
+      "date": "2026-12-03",
+      "petrol_delhi": 102.12,
+      "diesel_delhi": 95.2,
+      "petrol_mumbai": 111.21,
+      "diesel_mumbai": 97.83,
+      "petrol_chennai": 107.76,
+      "diesel_chennai": 99.55,
+      "petrol_bangalore": 111.68,
+      "diesel_bangalore": 99.56
     }
   ],
   "source_url": {
