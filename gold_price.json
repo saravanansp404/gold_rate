@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-03",
+  "last_updated": "2026-12-04",
   "source": "Goodreturns",
   "source_url": "https://www.goodreturns.in/gold-rates/",
   "unit": "INR",
   "prices": {
-    "22k_gold": 11614,
-    "24k_gold": 12670,
-    "silver": 170,
+    "22k_gold": 11800,
+    "24k_gold": 12873,
+    "silver": 175,
     "unit": "INR per gram"
   },
   "history": [
@@ -837,6 +837,12 @@
       "22k_gold": 11614,
       "24k_gold": 12670,
       "silver": 170
+    },
+    {
+      "date": "2026-12-04",
+      "22k_gold": 11800,
+      "24k_gold": 12873,
+      "silver": 175
     }
   ],
   "price_change": {
@@ -844,118 +850,126 @@
       {
         "weight_gram": 1,
         "today": {
-          "24k_gold": 12670,
-          "22k_gold": 11614,
-          "18k_gold": 9502
+          "24k_gold": 12873,
+          "22k_gold": 11800,
+          "18k_gold": 9655
         },
         "yesterday": {
-          "24k_gold": 12671,
-          "22k_gold": 11615,
-          "18k_gold": 9503
+          "24k_gold": 12993,
+          "22k_gold": 11910,
+          "18k_gold": 9745
         },
         "change": {
-          "24k_gold": -1,
-          "22k_gold": -1,
-          "18k_gold": -1
+          "24k_gold": -120,
+          "22k_gold": -110,
+          "18k_gold": -90
         }
       },
       {
         "weight_gram": 8,
         "today": {
-          "24k_gold": 101360,
-          "22k_gold": 92912,
-          "18k_gold": 76016
+          "24k_gold": 102984,
+          "22k_gold": 94400,
+          "18k_gold": 77240
         },
         "yesterday": {
-          "24k_gold": 101368,
-          "22k_gold": 92920,
-          "18k_gold": 76024
+          "24k_gold": 103944,
+          "22k_gold": 95280,
+          "18k_gold": 77960
         },
         "change": {
-          "24k_gold": -8,
-          "22k_gold": -8,
-          "18k_gold": -8
+          "24k_gold": -960,
+          "22k_gold": -880,
+          "18k_gold": -720
         }
       },
       {
         "weight_gram": 10,
         "today": {
-          "24k_gold": 126700,
-          "22k_gold": 116140,
-          "18k_gold": 95020
+          "24k_gold": 128730,
+          "22k_gold": 118000,
+          "18k_gold": 96550
         },
         "yesterday": {
-          "24k_gold": 126710,
-          "22k_gold": 116150,
-          "18k_gold": 95030
+          "24k_gold": 129930,
+          "22k_gold": 119100,
+          "18k_gold": 97450
         },
         "change": {
-          "24k_gold": -10,
-          "22k_gold": -10,
-          "18k_gold": -10
+          "24k_gold": -1200,
+          "22k_gold": -1100,
+          "18k_gold": -900
         }
       },
       {
         "weight_gram": 100,
         "today": {
-          "24k_gold": 1267000,
-          "22k_gold": 1161400,
-          "18k_gold": 950200
+          "24k_gold": 1287300,
+          "22k_gold": 1180000,
+          "18k_gold": 965500
         },
         "yesterday": {
-          "24k_gold": 1267100,
-          "22k_gold": 1161500,
-          "18k_gold": 950300
+          "24k_gold": 1299300,
+          "22k_gold": 1191000,
+          "18k_gold": 974500
         },
         "change": {
-          "24k_gold": -100,
-          "22k_gold": -100,
-          "18k_gold": -100
+          "24k_gold": -12000,
+          "22k_gold": -11000,
+          "18k_gold": -9000
         }
       }
     ],
     "silver": [
       {
         "weight_gram": 1,
-        "today": 170,
-        "yesterday": 170,
+        "today": 175,
+        "yesterday": 175,
         "change": 0
       },
       {
         "weight_gram": 8,
-        "today": 1359,
-        "yesterday": 1360,
-        "change": 1
+        "today": 1400,
+        "yesterday": 1400,
+        "change": 0
       },
       {
         "weight_gram": 10,
-        "today": 1699,
-        "yesterday": 1700,
-        "change": 1
+        "today": 1750,
+        "yesterday": 1750,
+        "change": 0
       },
       {
         "weight_gram": 100,
-        "today": 16990,
-        "yesterday": 17000,
-        "change": 10
+        "today": 17500,
+        "yesterday": 17500,
+        "change": 0
       },
       {
         "weight_gram": 1000,
-        "today": 169900,
-        "yesterday": 170000,
-        "change": 100
+        "today": 175000,
+        "yesterday": 175000,
+        "change": 0
       }
     ]
   },
   "last_10_days": {
     "gold": [
       {
+        "date": "2026-12-04",
+        "date_label": "Dec 04, 2026",
+        "24k_gold": 12873,
+        "22k_gold": 11800,
+        "change_24k": -120,
+        "change_22k": -110
+      },
+      {
         "date": "2026-12-03",
         "date_label": "Dec 03, 2026",
-        "24k_gold": 12670,
-        "22k_gold": 11614,
-        "change_24k": -1,
-        "change_22k": -1
+        "24k_gold": 12993,
+        "22k_gold": 11910,
+        "change_24k": 322,
+        "change_22k": 295
       },
       {
         "date": "2026-12-02",
@@ -1020,25 +1034,26 @@
         "22k_gold": 11300,
         "change_24k": -452,
         "change_22k": -415
-      },
-      {
-        "date": "2026-11-24",
-        "date_label": "Nov 24, 2026",
-        "24k_gold": 12780,
-        "22k_gold": 11715,
-        "change_24k": 124,
-        "change_22k": 115
       }
     ],
     "silver": [
       {
+        "date": "2026-12-04",
+        "date_label": "Dec 04, 2026",
+        "silver_1g": 175,
+        "silver_10g": 1750,
+        "silver_100g": 17500,
+        "silver_1kg": 175000,
+        "change_1kg": 0
+      },
+      {
         "date": "2026-12-03",
         "date_label": "Dec 03, 2026",
-        "silver_1g": 170,
-        "silver_10g": 1699,
-        "silver_100g": 16990,
-        "silver_1kg": 169900,
-        "change_1kg": -100
+        "silver_1g": 175,
+        "silver_10g": 1750,
+        "silver_100g": 17500,
+        "silver_1kg": 175000,
+        "change_1kg": 5000
       },
       {
         "date": "2026-12-02",
@@ -1111,15 +1126,6 @@
         "silver_100g": 16500,
         "silver_1kg": 165000,
         "change_1kg": -10000
-      },
-      {
-        "date": "2026-11-24",
-        "date_label": "Nov 24, 2026",
-        "silver_1g": 175,
-        "silver_10g": 1750,
-        "silver_100g": 17500,
-        "silver_1kg": 175000,
-        "change_1kg": 0
       }
     ]
   }
