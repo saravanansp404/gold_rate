@@ -1,14 +1,14 @@
 {
-  "last_updated": "2026-12-07",
+  "last_updated": "2026-12-08",
   "source": "Goodreturns",
   "unit": "INR per litre",
   "prices": {
     "petrol": {
       "new_delhi": 102.12,
       "mumbai": 111.21,
-      "chennai": 107.74,
+      "chennai": 107.76,
       "kolkata": 113.51,
-      "bangalore": 111.68,
+      "bangalore": 110.82,
       "hyderabad": 116.15
     },
     "diesel": {
@@ -16,7 +16,7 @@
       "mumbai": 97.83,
       "chennai": 99.55,
       "kolkata": 99.82,
-      "bangalore": 99.56,
+      "bangalore": 98.77,
       "hyderabad": 104.23
     }
   },
@@ -42,9 +42,9 @@
       },
       {
         "city": "Chennai",
-        "price": 107.74,
+        "price": 107.76,
         "yesterday": 107.74,
-        "change": 0.0
+        "change": 0.02
       },
       {
         "city": "Gurgaon",
@@ -60,9 +60,9 @@
       },
       {
         "city": "Bangalore",
-        "price": 111.68,
+        "price": 110.82,
         "yesterday": 111.68,
-        "change": 0.0
+        "change": -0.86
       },
       {
         "city": "Bhubaneswar",
@@ -146,9 +146,9 @@
       },
       {
         "city": "Bangalore",
-        "price": 99.56,
+        "price": 98.77,
         "yesterday": 99.56,
-        "change": 0.0
+        "change": -0.79
       },
       {
         "city": "Bhubaneswar",
@@ -200,12 +200,6 @@
         "state": "Andaman & Nicobar",
         "price": 88.66,
         "yesterday": 88.66,
-        "change": 0.0
-      },
-      {
-        "state": "Andhra Pradesh",
-        "price": 117.51,
-        "yesterday": 117.51,
         "change": 0.0
       },
       {
@@ -288,9 +282,9 @@
       },
       {
         "state": "Karnataka",
-        "price": 111.68,
+        "price": 110.82,
         "yesterday": 111.68,
-        "change": 0.0
+        "change": -0.86
       },
       {
         "state": "Kerala",
@@ -378,9 +372,9 @@
       },
       {
         "state": "Tamil Nadu",
-        "price": 107.74,
+        "price": 107.76,
         "yesterday": 107.74,
-        "change": 0.0
+        "change": 0.02
       },
       {
         "state": "Telangana",
@@ -418,12 +412,6 @@
         "state": "Andaman & Nicobar",
         "price": 84.56,
         "yesterday": 84.56,
-        "change": 0.0
-      },
-      {
-        "state": "Andhra Pradesh",
-        "price": 105.2,
-        "yesterday": 105.2,
         "change": 0.0
       },
       {
@@ -506,9 +494,9 @@
       },
       {
         "state": "Karnataka",
-        "price": 99.56,
+        "price": 98.77,
         "yesterday": 99.56,
-        "change": 0.0
+        "change": -0.79
       },
       {
         "state": "Kerala",
@@ -2172,6 +2160,17 @@
       "diesel_chennai": 99.55,
       "petrol_bangalore": 111.68,
       "diesel_bangalore": 99.56
+    },
+    {
+      "date": "2026-12-08",
+      "petrol_delhi": 102.12,
+      "diesel_delhi": 95.2,
+      "petrol_mumbai": 111.21,
+      "diesel_mumbai": 97.83,
+      "petrol_chennai": 107.76,
+      "diesel_chennai": 99.55,
+      "petrol_bangalore": 110.82,
+      "diesel_bangalore": 98.77
     }
   ],
   "source_url": {
