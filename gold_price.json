@@ -903,14 +903,14 @@
           "18k_gold": 9704
         },
         "yesterday": {
-          "24k_gold": 12851,
-          "22k_gold": 11780,
-          "18k_gold": 9638
+          "24k_gold": 12938,
+          "22k_gold": 11860,
+          "18k_gold": 0
         },
         "change": {
-          "24k_gold": 87,
-          "22k_gold": 80,
-          "18k_gold": 66
+          "24k_gold": 12938,
+          "22k_gold": 11860,
+          "18k_gold": 9704
         }
       },
       {
@@ -921,14 +921,14 @@
           "18k_gold": 77632
         },
         "yesterday": {
-          "24k_gold": 102808,
-          "22k_gold": 94240,
-          "18k_gold": 77104
+          "24k_gold": 103504,
+          "22k_gold": 94880,
+          "18k_gold": 0
         },
         "change": {
-          "24k_gold": 696,
-          "22k_gold": 640,
-          "18k_gold": 528
+          "24k_gold": 103504,
+          "22k_gold": 94880,
+          "18k_gold": 77632
         }
       },
       {
@@ -939,14 +939,14 @@
           "18k_gold": 97040
         },
         "yesterday": {
-          "24k_gold": 128510,
-          "22k_gold": 117800,
-          "18k_gold": 96380
+          "24k_gold": 129380,
+          "22k_gold": 118600,
+          "18k_gold": 0
         },
         "change": {
-          "24k_gold": 870,
-          "22k_gold": 800,
-          "18k_gold": 660
+          "24k_gold": 129380,
+          "22k_gold": 118600,
+          "18k_gold": 97040
         }
       },
       {
@@ -957,14 +957,14 @@
           "18k_gold": 970400
         },
         "yesterday": {
-          "24k_gold": 1285100,
-          "22k_gold": 1178000,
-          "18k_gold": 963800
+          "24k_gold": 1293800,
+          "22k_gold": 1186000,
+          "18k_gold": 0
         },
         "change": {
-          "24k_gold": 8700,
-          "22k_gold": 8000,
-          "18k_gold": 6600
+          "24k_gold": 1293800,
+          "22k_gold": 1186000,
+          "18k_gold": 970400
         }
       }
     ],
@@ -1003,6 +1003,14 @@
   },
   "last_10_days": {
     "gold": [
+      {
+        "date": "2026-12-13",
+        "date_label": "Dec 13, 2026",
+        "24k_gold": 12938,
+        "22k_gold": 11860,
+        "change_24k": 0,
+        "change_22k": 0
+      },
       {
         "date": "2026-12-12",
         "date_label": "Dec 12, 2026",
@@ -1074,17 +1082,18 @@
         "22k_gold": 11655,
         "change_24k": -278,
         "change_22k": -255
-      },
-      {
-        "date": "2026-12-03",
-        "date_label": "Dec 03, 2026",
-        "24k_gold": 12993,
-        "22k_gold": 11910,
-        "change_24k": 322,
-        "change_22k": 295
       }
     ],
     "silver": [
+      {
+        "date": "2026-12-13",
+        "date_label": "Dec 13, 2026",
+        "silver_1g": 170,
+        "silver_10g": 1700,
+        "silver_100g": 17000,
+        "silver_1kg": 170000,
+        "change_1kg": 0
+      },
       {
         "date": "2026-12-12",
         "date_label": "Dec 12, 2026",
@@ -1165,15 +1174,6 @@
         "silver_100g": 17500,
         "silver_1kg": 175000,
         "change_1kg": 0
-      },
-      {
-        "date": "2026-12-03",
-        "date_label": "Dec 03, 2026",
-        "silver_1g": 175,
-        "silver_10g": 1750,
-        "silver_100g": 17500,
-        "silver_1kg": 175000,
-        "change_1kg": 5000
       }
     ]
   }
