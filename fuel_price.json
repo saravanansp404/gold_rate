@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-11",
+  "last_updated": "2026-12-15",
   "source": "Goodreturns",
   "unit": "INR per litre",
   "prices": {
@@ -300,8 +300,8 @@
       },
       {
         "state": "Ladakh",
-        "price": 109.94,
-        "yesterday": 109.94,
+        "price": 110.01,
+        "yesterday": 110.01,
         "change": 0.0
       },
       {
@@ -336,8 +336,8 @@
       },
       {
         "state": "Mizoram",
-        "price": 106.54,
-        "yesterday": 106.54,
+        "price": 106.96,
+        "yesterday": 106.96,
         "change": 0.0
       },
       {
@@ -518,8 +518,8 @@
       },
       {
         "state": "Ladakh",
-        "price": 94.66,
-        "yesterday": 94.66,
+        "price": 94.73,
+        "yesterday": 94.73,
         "change": 0.0
       },
       {
@@ -554,8 +554,8 @@
       },
       {
         "state": "Mizoram",
-        "price": 95.16,
-        "yesterday": 95.16,
+        "price": 95.79,
+        "yesterday": 95.79,
         "change": 0.0
       },
       {
@@ -2208,6 +2208,17 @@
     },
     {
       "date": "2026-12-12",
+      "petrol_delhi": 102.12,
+      "diesel_delhi": 95.2,
+      "petrol_mumbai": 111.21,
+      "diesel_mumbai": 97.83,
+      "petrol_chennai": 107.76,
+      "diesel_chennai": 99.55,
+      "petrol_bangalore": 111.68,
+      "diesel_bangalore": 99.56
+    },
+    {
+      "date": "2026-12-15",
       "petrol_delhi": 102.12,
       "diesel_delhi": 95.2,
       "petrol_mumbai": 111.21,
