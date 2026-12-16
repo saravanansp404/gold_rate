@@ -203,12 +203,6 @@
         "change": 0.0
       },
       {
-        "state": "Andhra Pradesh",
-        "price": 117.51,
-        "yesterday": 117.51,
-        "change": 0.0
-      },
-      {
         "state": "Arunachal Pradesh",
         "price": 97.96,
         "yesterday": 97.96,
@@ -418,12 +412,6 @@
         "state": "Andaman & Nicobar",
         "price": 84.56,
         "yesterday": 84.56,
-        "change": 0.0
-      },
-      {
-        "state": "Andhra Pradesh",
-        "price": 105.2,
-        "yesterday": 105.2,
         "change": 0.0
       },
       {
