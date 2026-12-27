@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26",
+  "last_updated": "2026-12-27",
   "source": "Goodreturns",
   "source_url": "https://www.goodreturns.in/gold-rates/",
   "unit": "INR",
@@ -963,6 +963,12 @@
       "22k_gold": 11665,
       "24k_gold": 12726,
       "silver": 165
+    },
+    {
+      "date": "2026-12-27",
+      "22k_gold": 11665,
+      "24k_gold": 12726,
+      "silver": 165
     }
   ],
   "price_change": {
@@ -1076,6 +1082,14 @@
   "last_10_days": {
     "gold": [
       {
+        "date": "2026-12-27",
+        "date_label": "Dec 27, 2026",
+        "24k_gold": 12726,
+        "22k_gold": 11665,
+        "change_24k": 0,
+        "change_22k": 0
+      },
+      {
         "date": "2026-12-26",
         "date_label": "Dec 26, 2026",
         "24k_gold": 12726,
@@ -1146,17 +1160,18 @@
         "22k_gold": 11675,
         "change_24k": -27,
         "change_22k": -25
-      },
-      {
-        "date": "2026-12-17",
-        "date_label": "Dec 17, 2026",
-        "24k_gold": 12764,
-        "22k_gold": 11700,
-        "change_24k": -11,
-        "change_22k": -10
       }
     ],
     "silver": [
+      {
+        "date": "2026-12-27",
+        "date_label": "Dec 27, 2026",
+        "silver_1g": 165,
+        "silver_10g": 1650,
+        "silver_100g": 16500,
+        "silver_1kg": 165000,
+        "change_1kg": 0
+      },
       {
         "date": "2026-12-26",
         "date_label": "Dec 26, 2026",
@@ -1232,15 +1247,6 @@
       {
         "date": "2026-12-18",
         "date_label": "Dec 18, 2026",
-        "silver_1g": 165,
-        "silver_10g": 1650,
-        "silver_100g": 16500,
-        "silver_1kg": 165000,
-        "change_1kg": 0
-      },
-      {
-        "date": "2026-12-17",
-        "date_label": "Dec 17, 2026",
         "silver_1g": 165,
         "silver_10g": 1650,
         "silver_100g": 16500,
